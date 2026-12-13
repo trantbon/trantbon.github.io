@@ -91,6 +91,27 @@ a.navbar-link {
         }
     }
 
+    .hobby-list {
+        list-style: none;
+        margin-left: 0;
+        padding-left: 0;
+    }
+
+    .hobby-item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 0.6rem;
+
+        img {
+            width: 3rem;
+            height: 3rem;
+            flex: 0 0 3rem;
+            object-fit: contain;
+            border-radius: 0.5rem;
+        }
+    }
+
     a {
         min-width: 25vmax;
         margin: 0.5rem;
